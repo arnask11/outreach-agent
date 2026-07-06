@@ -1,0 +1,47 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "Scraper — find new targets",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["/Users/arnas/Desktop/outreach-agent/scraper.py"],
+      "port": 0
+    },
+    {
+      "name": "Runner — draft all queued emails",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["/Users/arnas/Desktop/outreach-agent/runner.py"],
+      "port": 0
+    },
+    {
+      "name": "Runner — dry run (preview 2 emails)",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["/Users/arnas/Desktop/outreach-agent/runner.py", "--dry-run", "2"],
+      "port": 0
+    },
+    {
+      "name": "Runner — follow-ups only",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["runner.py", "--followup"],
+      "port": 0
+    },
+    {
+      "name": "Runner — Gmail sync only",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["runner.py", "--sync"],
+      "port": 0
+    },
+    {
+      "name": "Excel — export tracker workbook",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["/Users/arnas/Desktop/outreach-agent/excel_sync.py"],
+      "port": 0
+    },
+    {
+      "name": "Excel — import edits from workbook",
+      "runtimeExecutable": "python3",
+      "runtimeArgs": ["/Users/arnas/Desktop/outreach-agent/excel_sync.py", "--import"],
+      "port": 0
+    }
+  ]
+}

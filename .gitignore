@@ -1,0 +1,40 @@
+# ── Secrets & credentials (never commit) ──────────────────────────────────
+.env
+.env.*
+!.env.example
+credentials.json
+token.json
+
+# ── Private outreach data (real emails & contacts) ──────────────────────────
+targets.csv
+drafted.csv
+missing_emails.csv
+blacklist.csv
+outreach_log.csv
+outreach_tracker.xlsx
+drafts_log.json
+memory.md
+
+# ── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ── OS & editor ─────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+.claude/settings.local.json
